@@ -1,0 +1,18 @@
+Pregunta 7:
+Respuesta:
+
+Repositorio: Es el contenedor virtual o carpeta del proyecto donde Git gestiona y organiza 
+todos los archivos, códigos fuente e imágenes. Su función principal es almacenar el 
+historial completo de modificaciones, permitiendo revisar versiones antiguas del código 
+y facilitando el trabajo en equipo de forma ordenada.
+
+Commit: Es una especie de captura de pantalla o foto instantánea que guarda el estado 
+de tus archivos en un momento específico del desarrollo. 
+Cada vez que confirmas un cambio importante con un commit, dejas guardado un punto de 
+control con un mensaje descriptivo que te permite regresar a esa versión exacta si algo 
+llega a fallar en el futuro.
+
+Push: Es el comando o acción de subir y transferir todos los commits que has realizado 
+de forma local en tu computadora hacia un servidor remoto en la nube como GitHub. 
+Sirve para actualizar el proyecto central, respaldar tu trabajo fuera de tu equipo físico 
+y permitir que tus compañeros de desarrollo tengan acceso a tus cambios más recientes.

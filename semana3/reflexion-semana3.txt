@@ -1,0 +1,14 @@
+Pregunta 9:
+¿Por qué es importante que los proyectos de software 
+mantengan un registro de cambios usando herramientas como Git?
+
+Respuesta: Git funciona como una máquina del tiempo para tu código. Cada vez que haces un commit, guardas una captura del proyecto.
+
+Cuando varios desarrolladores trabajan en el mismo proyecto al mismo tiempo, el mayor peligro es que uno sobrescriba el trabajo del otro. Git resuelve esto mediante las ramas (branches).
+
+Al ser un sistema descentralizado, cada desarrollador tiene una copia exacta de todo el historial del proyecto en su computadora. Si el servidor principal falla o una computadora se daña, el proyecto no se pierde; se puede restaurar completamente desde cualquier otro equipo de los miembros del equipo. Al subirlo a plataformas como GitHub o GitLab, se garantiza un respaldo seguro en la nube.
+
+En la industria actual, el software se actualiza constantemente. Las herramientas modernas de automatización se conectan directamente a tu repositorio de Git.
+
+Los mensajes que escribes en cada cambio (mensajes de commit) sirven como una bitácora del desarrollo. Al revisar el registro, cualquier programador nuevo que se sume al equipo puede entender la evolución del software, los errores que se han corregido y cómo está estructurada la lógica del negocio sin necesidad de un manual externo extenso.
+
